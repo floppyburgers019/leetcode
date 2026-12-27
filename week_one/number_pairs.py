@@ -33,4 +33,4 @@ nums=[1,2,3,1,1,3]
 sol_instance=Solution()
 print(sol_instance.numIdenticalPairs(nums))
 
-# Linear space and time complexity for the solution
+# Linear space and time complexity for the solution is  O(n)
